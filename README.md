@@ -128,11 +128,4 @@ epms/
 ## Author
 
 Mordekai
-
-GitHub: https://github.com/Mordekai32
-
-## License
-
-MIT License
-
-Copyright © 2026 Mordekai
+Nohi Tesfaye
